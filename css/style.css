@@ -1,0 +1,156 @@
+
+    .social-marquee {
+        white-space: nowrap;
+        animation: scroll-left 15s linear infinite;
+
+    }
+
+    .social-marquee:hover {
+        animation-play-state: paused;
+    }
+
+    @keyframes scroll-left {
+        0% {
+            transform: translateX(0%);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+
+    :root {
+        --main-navy: #1a237e;
+        --light-bg: #f4f8ff;
+    }
+
+
+    .main-title {
+        font-size: clamp(1.8rem, 5vw, 2.8rem);
+    }
+
+    /* Grid Layout */
+    .comparison-grid {
+        display: flex;
+        min-width: 800px;
+        /* Forces scroll on mobile like your 2nd image */
+        padding: 20px 10px;
+        align-items: stretch;
+    }
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Row Styling */
+    .header-space {
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .labels-col .header-space {
+        justify-content: flex-start;
+        padding-left: 15px;
+    }
+
+    .row-item {
+        height: 60px;
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+        font-weight: 500;
+    }
+
+    .platform-col .row-item,
+    .featured-col .row-item {
+        justify-content: center;
+    }
+
+    /* Zebra Striping Background */
+    .bg-light-blue {
+        background-color: var(--light-bg);
+        border-radius: 8px;
+    }
+
+    /* Featured Column Styling */
+    .featured-col {
+        position: relative;
+        z-index: 10;
+    }
+
+    .featured-card {
+        border: 2px solid var(--main-navy);
+        border-radius: 35px;
+        background: white;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        margin-top: -10px;
+        padding-bottom: 10px;
+    }
+
+    /* Icon Colors */
+    .main-brand-color {
+        color: var(--main-navy);
+    }
+
+    .active-check {
+        color: var(--main-navy);
+        font-size: 1.25rem;
+    }
+
+    .disabled-check {
+        color: #e0e6ed;
+        font-size: 1.25rem;
+    }
+
+    /* Custom Scrollbar for Mobile */
+    .table-responsive::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    .table-responsive::-webkit-scrollbar-thumb {
+        background: #cbd5e0;
+        border-radius: 10px;
+    }
+
+    .scroll-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 10;
+        width: 40px;
+        height: 40px;
+        border: none;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        font-size: 24px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .scroll-left {
+        left: 5px;
+    }
+
+    .scroll-right {
+        right: 5px;
+    }
+
+    .scroll-btn:hover {
+        background: #000;
+        color: #fff;
+    }
+
+    /* Hide scrollbar but keep scroll */
+    #cardScroller::-webkit-scrollbar {
+        display: none;
+    }
+
+    #cardScroller {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
