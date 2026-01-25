@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,16 +9,19 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/color.css">
+    <style>
+    </style>
 </head>
+
 <body>
 
-    <!-- section 1 -->
-    <section class="bg-darkblue">
+    <!-- section 0 -->
+    <section class="bg-darkblue sticky-top" id="main-header">
         <header class="container">
             <nav class="navbar navbar-expand-lg">
                 <div class="container-fluid">
-                    <a class="navbar-brand" href="#">
-                        <img src="image/Logo White.svg" style="width: 12rem; height: 3rem;" alt="">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="image/logo white.png" class="logo" style="width: 12rem; height: 3rem;" alt="">
                     </a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                         data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
@@ -40,14 +44,17 @@
                             </li>
                         </ul>
                         <div class="d-flex">
-                            <a href="" class="btn btn-light">Get Startes</a>
+                            <a href="" class="btn btn-light">Get Started</a>
                         </div>
                     </div>
                 </div>
             </nav>
         </header>
+    </section>
+    <!-- section 1 -->
+    <section class="bg-darkblue">
         <div class="container">
-            <div class="row mt-5 py-5 align-items-center">
+            <div class="row py-5 align-items-center">
 
                 <!-- IMAGE (1st on mobile, 2nd on desktop) -->
                 <div class="col-md-6 order-1 order-md-2 text-center">
@@ -68,7 +75,7 @@
                     </p>
 
                     <!-- Button full width ONLY on mobile -->
-                    <a href="" class="btn btn-light w-25 w-md-auto">
+                    <a href="" class="btn btn-light w-md-auto">
                         Get Started
                     </a>
 
@@ -78,73 +85,43 @@
 
     </section>
     <!-- section 2 -->
-    <section class="bg-dark py-4 overflow-hidden">
+    <section class="bg-dark py-4 overflow-hidden" id="social-ticker">
         <div class="container-fluid">
-            <div class="d-flex align-items-center gap-5 social-marquee">
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/TikTok.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
+            <div class="social-marquee-wrapper">
+                <div class="social-marquee">
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/TikTok.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/Discord.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/Twitch.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/Vimeo.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/TikTok.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/Discord.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/Twitch.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
+                    <div class="d-flex align-items-center text-white gap-2">
+                        <img src="Social Icon/Vimeo.svg" width="24">
+                        <p class="mb-0">Creators Crib</p>
+                    </div>
                 </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Discord.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Twitch.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Vimeo.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <!-- Duplicate for smooth infinite scroll -->
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/TikTok.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Discord.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/TikTok.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Discord.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Twitch.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Vimeo.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <!-- Duplicate for smooth infinite scroll -->
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/TikTok.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-                <div class="d-flex align-items-center text-white gap-2">
-                    <img src="Social Icon/Discord.svg" width="24">
-                    <p class="mb-0">Creators Crib</p>
-                </div>
-
-
             </div>
         </div>
     </section>
@@ -168,9 +145,9 @@
                     <div class="position-relative">
                         <img src="image/Image.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User One</small>
+                                <small class="fw-semibold text-white">User One</small>
                             </div>
                             <div class="dropdown">
                                 <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
@@ -189,9 +166,9 @@
                     <div class="position-relative">
                         <img src="image/Image-1.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image-1.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Two</small>
+                                <small class="fw-semibold text-white">User Two</small>
                             </div>
                             <div class="dropdown">
                                 <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
@@ -210,9 +187,9 @@
                     <div class="position-relative">
                         <img src="image/Image-2.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image-2.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Three</small>
+                                <small class="fw-semibold text-white">User Three</small>
                             </div>
                             <div class="dropdown">
                                 <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
@@ -231,9 +208,9 @@
                     <div class="position-relative">
                         <img src="image/Image-3.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image-3.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Four</small>
+                                <small class="fw-semibold text-white">User Four</small>
                             </div>
                             <div class="dropdown">
                                 <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
@@ -252,9 +229,30 @@
                     <div class="position-relative">
                         <img src="image/Image-4.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image-4.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Five</small>
+                                <small class="fw-semibold text-white">User Five</small>
+                            </div>
+                            <div class="dropdown">
+                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="#">View</a></li>
+                                    <li><a class="dropdown-item" href="#">Edit</a></li>
+                                    <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 1 -->
+                <div class="card" style="min-width:260px; flex: 0 0 auto;">
+                    <div class="position-relative">
+                        <img src="image/Image-5.png" class="card-img-top" alt="">
+                        <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
+                                <img src="image/Image-5.png" class="rounded-circle" width="28" height="28">
+                                <small class="fw-semibold text-white">User One</small>
                             </div>
                             <div class="dropdown">
                                 <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
@@ -273,30 +271,9 @@
                     <div class="position-relative">
                         <img src="image/Image.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User One</small>
-                            </div>
-                            <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
-                                <ul class="dropdown-menu dropdown-menu-end">
-                                    <li><a class="dropdown-item" href="#">View</a></li>
-                                    <li><a class="dropdown-item" href="#">Edit</a></li>
-                                    <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CARD 1 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
-                    <div class="position-relative">
-                        <img src="image/Image.png" class="card-img-top" alt="">
-                        <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
-                                <img src="image/Image.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User One</small>
+                                <small class="fw-semibold text-white">User One</small>
                             </div>
                             <div class="dropdown">
                                 <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
@@ -317,7 +294,6 @@
 
         </div>
     </section>
-
     <!-- section 4 -->
     <section class="mt-5">
         <div class="container">
@@ -326,8 +302,8 @@
             </div>
             <div class="row row-cols-1 row-cols-md-3 g-4 mt-5">
                 <div class="col">
-                    <div class="card align-items-center">
-                        <img src="image/Direct Monetization.svg" class="card-img-top" style="width: 7rem;" alt="...">
+                    <div class="card align-items-center border-0">
+                        <img src="image/Direct Monetization.png" class="card-img-top" style="width: 12rem;" alt="...">
                         <div class="card-body text-center">
                             <h5 class="card-title">Direct Monetization</h5>
                             <p class="card-text">Keep 80% your earning.No middlemen,no hidden fees.Get paid directly for
@@ -336,8 +312,8 @@
                     </div>
                 </div>
                 <div class="col">
-                    <div class="card align-items-center">
-                        <img src="image/Build Your Community.svg" class="card-img-top" style="width: 7rem;" alt="...">
+                    <div class="card align-items-center border-0">
+                        <img src="image/Build Your Community.png" class="card-img-top" style="width: 12rem;" alt="...">
                         <div class="card-body text-center">
                             <h5 class="card-title">Build Your Community</h5>
                             <p class="card-text">Keep 80% your earning.No middlemen,no hidden fees.Get paid directly for
@@ -346,8 +322,8 @@
                     </div>
                 </div>
                 <div class="col">
-                    <div class="card align-items-center">
-                        <img src="image/Fast Flexible Payouts.svg" class="card-img-top" alt="..." style="width: 7rem;">
+                    <div class="card align-items-center border-0">
+                        <img src="image/Fast Flexible Payouts.png" class="card-img-top" alt="..." style="width: 12rem;">
                         <div class="card-body text-center">
                             <h5 class="card-title">Fast Flexible Payouts</h5>
                             <p class="card-text">Keep 80% your earning.No middlemen,no hidden fees.Get paid directly for
@@ -390,7 +366,7 @@
             <div class="row row-cols-1 row-cols-md-3 g-4 mt-5">
                 <div class="col">
                     <div class="card align-items-center border-bottom border-end border-primary border-4  h-100">
-                        <img src="image/Sign-Up in Seconds.svg" class="card-img-top mt-5" style="width: 7rem;"
+                        <img src="image/Sign-Up in Seconds.png" class="card-img-top mt-5" style="width: 10rem;"
                             alt="...">
                         <div class="card-body text-center">
                             <h5 class="card-title">Sign-Up in Seconds</h5>
@@ -402,7 +378,7 @@
                 <div class="col">
                     <div
                         class="card align-items-center border-bottom border-end border-primary border-3 shadow-lg h-100">
-                        <img src="image/Create & Set Pricing.svg" class="card-img-top mt-5" style="width: 4rem;"
+                        <img src="image/Create & Set Pricing.png" class="card-img-top mt-5" style="width: 10rem;"
                             alt="...">
                         <div class="card-body text-center">
                             <h5 class="card-title">Create & Set Pricing</h5>
@@ -414,7 +390,7 @@
                 <div class="col">
                     <div
                         class="card align-items-center border-bottom border-end border-primary border-3 shadow-lg h-100">
-                        <img src="image/Start Earning Money.svg" class="card-img-top mt-5" style="width: 7rem;"
+                        <img src="image/Start Earning Money.png" class="card-img-top mt-5" style="width: 10rem;"
                             alt="...">
                         <div class="card-body text-center">
                             <h5 class="card-title">Start Earning Money</h5>
@@ -585,46 +561,66 @@
     <section class="mt-5">
         <div class="container">
             <div class="text-center">
-                <h1>You're in good in hands</h1>
+                <h1>You're in good hands</h1>
                 <p>From start to finish here's exactly how we got you covered:</p>
             </div>
-            <div class="row row-cols-1 row-cols-md-6 gap-4 mt-5">
-                <div class="card">
-                    <div class="card-body text-center">
-                        <img src="image/Account Setup.svg" class="card-img-top" style="width: 6rem;" alt="...">
-                        <p class="card-text">Account Setup</p>
+
+            <div class="row row-cols-2 row-cols-lg-6 g-4 justify-content-center mt-5">
+
+                <div class="col">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <img src="image/Account Setup.png" style="width:6rem" alt="">
+                            <p class="card-text mt-2">Account Setup</p>
+                        </div>
                     </div>
                 </div>
-                <div class="card">
-                    <div class="card-body text-center">
-                        <img src="image/Creator Branding.svg" class="card-img-top" style="width: 6rem;" alt="...">
-                        <p class="card-text">Creator Branding</p>
+
+                <div class="col">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <img src="image/Creator Branding.png" style="width:6rem" alt="">
+                            <p class="card-text mt-2">Creator Branding</p>
+                        </div>
                     </div>
                 </div>
-                <div class="card">
-                    <div class="card-body text-center">
-                        <img src="image/Digital Upload.svg" class="card-img-top" style="width: 6rem;" alt="...">
-                        <p class="card-text">Digital Upload</p>
+
+                <div class="col">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <img src="image/Digital Upload.png" style="width:6rem" alt="">
+                            <p class="card-text mt-2">Digital Upload</p>
+                        </div>
                     </div>
                 </div>
-                <div class="card">
-                    <div class="card-body text-center">
-                        <img src="image/Content Access.svg" class="card-img-top" style="width: 6rem;" alt="...">
-                        <p class="card-text">Content Access</p>
+
+                <div class="col">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <img src="image/Content Access.png" style="width:6rem" alt="">
+                            <p class="card-text mt-2">Content Access</p>
+                        </div>
                     </div>
                 </div>
-                <div class="card">
-                    <div class="card-body text-center">
-                        <img src="image/Subscription Mgt..svg" class="card-img-top" style="width: 6rem;" alt="...">
-                        <p class="card-text">Subscription Mgt.</p>
+
+                <div class="col">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <img src="image/Subscription Mgt..png" style="width:6rem" alt="">
+                            <p class="card-text mt-2">Subscription Mgt.</p>
+                        </div>
                     </div>
                 </div>
-                <div class="card">
-                    <div class="card-body text-center">
-                        <img src="image/Earnings State.svg" class="card-img-top" style="width: 6rem;" alt="...">
-                        <p class="card-text">Earnings State</p>
+
+                <div class="col">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <img src="image/Earnings State.png" style="width:6rem" alt="">
+                            <p class="card-text mt-2">Earnings State</p>
+                        </div>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -656,10 +652,10 @@
             <div class="row g-4">
 
                 <!-- Brand -->
-                <div class="col-md-3">
+                <div class="col-6 col-md-3">
                     <div class="d-flex align-items-center gap-2 mb-3">
-                        <div class=" text-white  d-flex fw-bold" style="width:36px;height:36px;">
-                            <img src="image/Logo Black.svg" alt="">
+                        <div class=" text-white fs-1  d-flex fw-bold" style="width:36px;height:36px;">
+                            <img src="image/logo bkack.png" alt="">
                         </div>
                     </div>
                     <p class="text-secondary small mb-0">
@@ -668,7 +664,7 @@
                 </div>
 
                 <!-- Pages -->
-                <div class="col-md-2">
+                <div class="col-6 col-md-2">
                     <h6 class="fw-semibold mb-3">Pages</h6>
                     <ul class="list-unstyled small">
                         <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Home</a></li>
@@ -680,7 +676,7 @@
                 </div>
 
                 <!-- Legal -->
-                <div class="col-md-2">
+                <div class="col-6 col-md-2">
                     <h6 class="fw-semibold mb-3">Legal</h6>
                     <ul class="list-unstyled small">
                         <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Privacy Policy</a></li>
@@ -692,7 +688,7 @@
                 </div>
 
                 <!-- Social -->
-                <div class="col-md-2">
+                <div class="col-6 col-md-2">
                     <h6 class="fw-semibold mb-3">Social</h6>
                     <ul class="list-unstyled small">
                         <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Instagram</a></li>
@@ -702,7 +698,7 @@
                 </div>
 
                 <!-- Contact -->
-                <div class="col-md-3">
+                <div class=" col-md-3">
                     <div class="d-flex gap-3 mb-3">
                         <div
                             class="bg-primary me-3 bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center">
@@ -748,7 +744,12 @@
 
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
+    <script src="js/jquery-3.7.0.min.js"></script>
+    <script src="js/section2.js"></script>
 
+    <script>
+       
+    </script>
 
 </body>
 

@@ -1,156 +1,209 @@
+/* section 0 */
 
-    .social-marquee {
-        white-space: nowrap;
-        animation: scroll-left 15s linear infinite;
+/* Initial state */
+#main-header {
+    transition: all 0.3s ease;
+}
 
-    }
+#main-header.scrolled {
+    background-color: #e4e2e2 !important;
+}
 
-    .social-marquee:hover {
-        animation-play-state: paused;
-    }
+#main-header.scrolled .nav-link {
+    color: #000 !important;
+}
 
-    @keyframes scroll-left {
-        0% {
-            transform: translateX(0%);
-        }
+#main-header.scrolled .btn {
+    background-color: #000 !important;
+    color: #fff !important;
+}
 
-        100% {
-            transform: translateX(-50%);
-        }
-    }
+#main-header.scrolled .navbar-brand img {
+    filter: invert(1);
+    /* Optional: invert logo color for dark on white background */
+}
 
-    :root {
-        --main-navy: #1a237e;
-        --light-bg: #f4f8ff;
-    }
+/* section 2 */
+
+.social-marquee-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.social-marquee {
+    display: flex;
+    gap: 3rem;
+    width: max-content;
+    white-space: nowrap;
+}
 
 
-    .main-title {
-        font-size: clamp(1.8rem, 5vw, 2.8rem);
-    }
+/* section 7 */
+:root {
+    --main-navy: #1a237e;
+    --light-bg: #7391b9;
+}
 
-    /* Grid Layout */
+
+/* =========================
+   Monetization Section CSS
+   ========================= */
+
+.monetization-section {
+    padding: 5rem 0;
+    background: #fff;
+}
+
+/* Main Title */
+.main-title {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Scrollable Wrapper */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Custom Scrollbar */
+.table-responsive::-webkit-scrollbar {
+    height: 6px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 10px;
+}
+
+/* =========================
+   Comparison Grid
+   ========================= */
+.comparison-grid {
+    display: flex;
+    min-width: 800px;
+    /* forces horizontal scroll on small screens */
+    padding: 0 10px;
+    align-items: stretch;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   Header Space (Icons / Titles)
+   ========================= */
+.header-space {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.labels-col .header-space {
+    justify-content: flex-start;
+    padding-left: 15px;
+}
+
+/* =========================
+   Row Items
+   ========================= */
+.row-item {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    font-weight: 500;
+}
+
+.platform-col .row-item,
+.featured-col .row-item {
+    justify-content: center;
+}
+
+/* Zebra Striping Background */
+.bg-light-blue {
+    background-color: var(--light-bg, #f1f6fb);
+
+}
+
+/* =========================
+   Featured Column Styling
+   ========================= */
+.featured-col {
+    position: relative;
+    z-index: 10;
+}
+
+.featured-card {
+    border: 2px solid var(--main-navy, #1e3a8a);
+    border-radius: 35px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-top: 0;
+    /* Remove previous negative margin */
+    padding-bottom: 10px;
+}
+
+/* Force Row Height in Featured Card */
+.featured-card .header-space,
+.labels-col .header-space,
+.platform-col .header-space {
+    height: 100px;
+}
+
+.featured-card .row-item,
+.platform-col .row-item,
+.labels-col .row-item {
+    height: 60px;
+    margin: 0;
+}
+
+/* =========================
+   Icons & Check Styling
+   ========================= */
+.main-brand-color {
+    color: var(--main-navy, #1e3a8a);
+}
+
+.active-check {
+    color: var(--main-navy, #1e3a8a);
+    font-size: 1.25rem;
+}
+
+.disabled-check {
+    color: #e0e6ed;
+    font-size: 1.25rem;
+}
+
+
+/* =========================
+   Responsive Adjustments
+   ========================= */
+@media (max-width: 991px) {
     .comparison-grid {
-        display: flex;
-        min-width: 800px;
-        /* Forces scroll on mobile like your 2nd image */
-        padding: 20px 10px;
-        align-items: stretch;
+        min-width: 600px;
     }
+}
 
-    .column {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
+@media (max-width: 768px) {
+    .comparison-grid {
+        min-width: 500px;
     }
+}
 
-    /* Row Styling */
-    .header-space {
-        height: 100px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+@media (max-width: 576px) {
+    .comparison-grid {
+        min-width: 400px;
     }
+}
 
-    .labels-col .header-space {
-        justify-content: flex-start;
-        padding-left: 15px;
-    }
-
-    .row-item {
-        height: 60px;
-        display: flex;
-        align-items: center;
-        padding: 0 15px;
-        font-weight: 500;
-    }
-
-    .platform-col .row-item,
-    .featured-col .row-item {
-        justify-content: center;
-    }
-
-    /* Zebra Striping Background */
-    .bg-light-blue {
-        background-color: var(--light-bg);
-        border-radius: 8px;
-    }
-
-    /* Featured Column Styling */
-    .featured-col {
-        position: relative;
-        z-index: 10;
-    }
-
-    .featured-card {
-        border: 2px solid var(--main-navy);
-        border-radius: 35px;
-        background: white;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-        margin-top: -10px;
-        padding-bottom: 10px;
-    }
-
-    /* Icon Colors */
-    .main-brand-color {
-        color: var(--main-navy);
-    }
-
-    .active-check {
-        color: var(--main-navy);
-        font-size: 1.25rem;
-    }
-
-    .disabled-check {
-        color: #e0e6ed;
-        font-size: 1.25rem;
-    }
-
-    /* Custom Scrollbar for Mobile */
-    .table-responsive::-webkit-scrollbar {
-        height: 6px;
-    }
-
-    .table-responsive::-webkit-scrollbar-thumb {
-        background: #cbd5e0;
-        border-radius: 10px;
-    }
-
-    .scroll-btn {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        z-index: 10;
-        width: 40px;
-        height: 40px;
-        border: none;
-        border-radius: 50%;
-        background: #fff;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-        font-size: 24px;
-        font-weight: bold;
-        cursor: pointer;
-    }
-
-    .scroll-left {
-        left: 5px;
-    }
-
-    .scroll-right {
-        right: 5px;
-    }
-
-    .scroll-btn:hover {
-        background: #000;
-        color: #fff;
-    }
-
-    /* Hide scrollbar but keep scroll */
-    #cardScroller::-webkit-scrollbar {
-        display: none;
-    }
-
-    #cardScroller {
-        -ms-overflow-style: none;
-        scrollbar-width: none;
-    }
+#cardScroller {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
