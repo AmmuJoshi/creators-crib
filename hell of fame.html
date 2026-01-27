@@ -10,14 +10,36 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/color.css">
 </head>
+<style>
+    .drag-scroll {
+        overflow-x: auto;
+        overflow-y: hidden;
+        cursor: grab;
+        scroll-behavior: smooth;
 
+        /* Hide scrollbar */
+        -ms-overflow-style: none;
+        /* IE & Edge */
+        scrollbar-width: none;
+        /* Firefox */
+    }
+
+    .drag-scroll::-webkit-scrollbar {
+        display: none;
+        /* Chrome, Safari */
+    }
+
+    .drag-scroll:active {
+        cursor: grabbing;
+    }
+</style>
 <body>
 
     <header class="container">
         <nav class="navbar navbar-expand-lg">
             <div class="container-fluid">
-                <a class="navbar-brand" href="#">
-                    <img src="image/Logo Black.svg" style="width: 12rem; height: 3rem;" alt="">
+                <a class="navbar-brand" href="index.html">
+                    <img src="image/logo bkack.png" style="width: 12rem; height: 3rem;" alt="">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
@@ -30,7 +52,7 @@
                             <a class="nav-link active text-dark" aria-current="page" href="index.html">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" href="hell of fame.html">Hell of fame</a>
+                            <a class="nav-link text-dark" href="hell of fame.html">Hall of fame</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link text-dark" href="affiliate.html">Affiliate</a>
@@ -66,7 +88,7 @@
                     <!-- Right: Top Creators Card -->
                     <div class="col-md-6 mt-4 mt-md-0">
                         <div class="card shadow-sm">
-                            <h5 class="card-header bg-darkblue text-light">Top Creators This Month</h5>
+                            <h5 class="card-header bg-darkblue text-light"><i class="bi bi-trophy me-2"></i>Top Creators This Month</h5>
                             <div class="card-body " style="max-height: 260px; overflow-y: auto;">
 
                                 <div class="d-flex flex-column gap-3">
@@ -75,19 +97,19 @@
                                         <!-- Left: Rank + Avatar + Name -->
                                         <div class="d-flex align-items-center gap-3">
                                             <span
-                                                class="rounded-circle bg-info d-flex justify-content-center align-items-center text-white"
+                                                class="rounded-circle bg-darkblue d-flex justify-content-center align-items-center text-white"
                                                 style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem;">#1</span>
                                             <img src="Avater/Devon Lane.png" class="rounded-circle"
                                                 style="width: 3rem; height: 3rem; object-fit: cover;" alt="Avatar">
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column fw-bold" style="color: #00167b;">
                                                 Devon Lane
                                                 <small class="text-muted">@elexcreates</small>
                                             </div>
                                         </div>
                                         <!-- Right: Earnings + Subs -->
-                                        <div class="text-end d-flex flex-column">
+                                        <div class="text-end d-flex flex-column fw-bold" style="color: #00167b;">
                                             $12,450
-                                            <small class="text-muted">5.2k subs</small>
+                                            <small class="text-muted" >5.2k subs</small>
                                         </div>
                                     </div>
 
@@ -95,16 +117,16 @@
                                     <div class="d-flex align-items-center justify-content-between">
                                         <div class="d-flex align-items-center gap-3">
                                             <span
-                                                class="rounded-circle bg-info d-flex justify-content-center align-items-center text-white"
-                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem;">#2</span>
+                                                class="rounded-circle d-flex justify-content-center align-items-center text-white"
+                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem; background-color: #97a2d3;">#2</span>
                                             <img src="Avater/Eleanor Pena.png" class="rounded-circle"
                                                 style="width: 3rem; height: 3rem; object-fit: cover;" alt="Avatar">
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column fw-bold" style="color: #00167b;">
                                                 Eleanor Pena
                                                 <small class="text-muted">@johndoe</small>
                                             </div>
                                         </div>
-                                        <div class="text-end d-flex flex-column">
+                                        <div class="text-end d-flex flex-column fw-bold" style="color: #00167b;">
                                             $9,780
                                             <small class="text-muted">4.1k subs</small>
                                         </div>
@@ -114,16 +136,16 @@
                                     <div class="d-flex align-items-center justify-content-between">
                                         <div class="d-flex align-items-center gap-3">
                                             <span
-                                                class="rounded-circle bg-info d-flex justify-content-center align-items-center text-white"
-                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem;">#3</span>
+                                                class="rounded-circle  d-flex justify-content-center align-items-center text-white"
+                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem; background-color: #97a2d3;">#3</span>
                                             <img src="Avater/Jenny Wilson.png" class="rounded-circle"
                                                 style="width: 3rem; height: 3rem; object-fit: cover;" alt="Avatar">
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column fw-bold" style="color: #00167b;">
                                                 Jenny Wilson
                                                 <small class="text-muted">@janesmith</small>
                                             </div>
                                         </div>
-                                        <div class="text-end d-flex flex-column">
+                                        <div class="text-end d-flex flex-column fw-bold" style="color: #00167b;">
                                             $8,200
                                             <small class="text-muted">3.8k subs</small>
                                         </div>
@@ -133,16 +155,16 @@
                                     <div class="d-flex align-items-center justify-content-between">
                                         <div class="d-flex align-items-center gap-3">
                                             <span
-                                                class="rounded-circle bg-info d-flex justify-content-center align-items-center text-white"
-                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem;">#4</span>
+                                                class="rounded-circle d-flex justify-content-center align-items-center text-white"
+                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem; background-color: #97a2d3;">#4</span>
                                             <img src="Avater/Courtney Henry.png" class="rounded-circle"
                                                 style="width: 3rem; height: 3rem; object-fit: cover;" alt="Avatar">
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column fw-bold" style="color: #00167b;">
                                                 Courtney Henry
                                                 <small class="text-muted">@chrislee</small>
                                             </div>
                                         </div>
-                                        <div class="text-end d-flex flex-column">
+                                        <div class="text-end d-flex flex-column fw-bold" style="color: #00167b;">
                                             $7,500
                                             <small class="text-muted">3.5k subs</small>
                                         </div>
@@ -152,16 +174,16 @@
                                     <div class="d-flex align-items-center justify-content-between">
                                         <div class="d-flex align-items-center gap-3">
                                             <span
-                                                class="rounded-circle bg-info d-flex justify-content-center align-items-center text-white"
-                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem;">#5</span>
+                                                class="rounded-circle  d-flex justify-content-center align-items-center text-white"
+                                                style="width: 2.5rem; height: 2.5rem; font-size: 0.9rem; background-color: #97a2d3;">#5</span>
                                             <img src="Avater/Ronald Richards.png" class="rounded-circle"
                                                 style="width: 3rem; height: 3rem; object-fit: cover;" alt="Avatar">
-                                            <div class="d-flex flex-column">
+                                            <div class="d-flex flex-column fw-bold" style="color: #00167b;">
                                                 Ronald Richards
                                                 <small class="text-muted">@sarahconnor</small>
                                             </div>
                                         </div>
-                                        <div class="text-end d-flex flex-column">
+                                        <div class="text-end d-flex flex-column fw-bold" style="color: #00167b;">
                                             $6,900
                                             <small class="text-muted">3.1k subs</small>
                                         </div>
@@ -187,105 +209,156 @@
         </div>
 
         <!-- Scroll Wrapper -->
-        <div class="position-relative mt-4">
+        <div class="position-relative overflow-hidden mt-4">
             <!-- Cards Row with horizontal scroll -->
-            <div id="cardScroller" class="d-flex gap-3 overflow-auto py-3 px-3">
+            <div class="d-flex gap-3 py-3 px-3 drag-scroll">
 
                 <!-- CARD 1 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
-                    <div class="position-relative">
-                        <img src="image/Image.png" class="card-img-top" alt="">
-                        <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
-                                <img src="image/Image.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User One</small>
+                <div class="card border-0 rounded-4 overflow-hidden"
+                    style="min-width:260px; flex: 0 0 auto; aspect-ratio: 3/4;">
+                    <div class="position-relative h-100">
+                        <img src="image/Image.png" class="w-100 h-100 object-fit-cover" alt="Content">
+
+                        <div
+                            class="position-absolute top-0 start-0 end-0 d-flex justify-content-between align-items-center p-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <img src="image/Image.png" class="rounded-circle border border-white border-1"
+                                    width="32" height="32">
+                                <small class="fw-semibold text-white shadow-sm">beautybylia</small>
                             </div>
-                            <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
-                                <ul class="dropdown-menu dropdown-menu-end">
-                                    <li><a class="dropdown-item" href="#">View</a></li>
-                                    <li><a class="dropdown-item" href="#">Edit</a></li>
-                                    <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
-                                </ul>
+
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="dropdown">
+                                    <button class="btn btn-link text-white p-0 border-0" data-bs-toggle="dropdown">
+                                        <i class="bi bi-three-dots text-white"></i>
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li><a class="dropdown-item" href="#">View</a></li>
+                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                        <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom overlay -->
+                        <div class="position-absolute bottom-0 start-0 p-3">
+                            <div
+                                class="d-flex align-items-center gap-2 bg-white bg-opacity-25 backdrop-blur rounded-pill px-3 py-1 text-white">
+                                <small class="fw-bold">
+                                    <i class="bi bi-play-fill"></i>
+                                    242.1K
+                                </small>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- CARD 2 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
+                <div class="card border-0 rounded-4 overflow-hidden" style="min-width:260px; flex: 0 0 auto;">
                     <div class="position-relative">
                         <img src="image/Image-1.png" class="card-img-top" alt="">
-                        <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                        <div
+                            class="position-absolute top-0 start-0 end-0 d-flex justify-content-between align-items-center p-3">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1  bg-opacity-50">
                                 <img src="image/Image-1.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Two</small>
+                                <small class="fw-semibold text-white">beautybylia</small>
                             </div>
-                            <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
-                                <ul class="dropdown-menu dropdown-menu-end">
-                                    <li><a class="dropdown-item" href="#">View</a></li>
-                                    <li><a class="dropdown-item" href="#">Edit</a></li>
-                                    <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
-                                </ul>
+                            <span class="badge bg-danger rounded-pill px-3 py-2 d-flex align-items-center gap-1">
+                                Live
+                                <span class="bg-white rounded-circle" style="width:6px;height:6px;"></span>
+                            </span>
+                        </div>
+
+                        <!-- Bottom overlay -->
+                        <div class="position-absolute bottom-0 start-0 p-3">
+                            <div
+                                class="d-flex align-items-center gap-2 bg-white bg-opacity-25 backdrop-blur rounded-pill px-3 py-1 text-white">
+                                <small class="fw-bold">
+                                    <i class="bi bi-play-fill"></i>
+                                    242.1K
+                                </small>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- CARD 3 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
+                <div class="card border-0 rounded-4 overflow-hidden" style="min-width:260px; flex: 0 0 auto;">
                     <div class="position-relative">
                         <img src="image/Image-2.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image-2.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Three</small>
+                                <small class="fw-semibold text-white">beautybylia</small>
                             </div>
                             <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
+                                <button class="btn btn-sm text-white rounded-circle" data-bs-toggle="dropdown">
+                                    <i class="bi bi-three-dots text-white"></i>
+                                </button>
                                 <ul class="dropdown-menu dropdown-menu-end">
                                     <li><a class="dropdown-item" href="#">View</a></li>
                                     <li><a class="dropdown-item" href="#">Edit</a></li>
                                     <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
                                 </ul>
+                            </div>
+                        </div>
+
+                        <!-- Bottom overlay -->
+                        <div class="position-absolute bottom-0 start-0 p-3">
+                            <div
+                                class="d-flex align-items-center gap-2 bg-white bg-opacity-25 backdrop-blur rounded-pill px-3 py-1 text-white">
+                                <small class="fw-bold">
+                                    <i class="bi bi-play-fill"></i>
+                                    242.1K
+                                </small>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- CARD 4 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
+                <div class="card border-0 rounded-4 overflow-hidden" style="min-width:260px; flex: 0 0 auto;">
                     <div class="position-relative">
                         <img src="image/Image-3.png" class="card-img-top" alt="">
-                        <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                        <div
+                            class="position-absolute top-0 start-0 end-0 d-flex justify-content-between align-items-center p-3">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1  bg-opacity-50">
                                 <img src="image/Image-3.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Four</small>
+                                <small class="fw-semibold text-white">beautybylia</small>
                             </div>
-                            <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
-                                <ul class="dropdown-menu dropdown-menu-end">
-                                    <li><a class="dropdown-item" href="#">View</a></li>
-                                    <li><a class="dropdown-item" href="#">Edit</a></li>
-                                    <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
-                                </ul>
+                            <span class="badge bg-danger rounded-pill px-3 py-2 d-flex align-items-center gap-1">
+                                Live
+                                <span class="bg-white rounded-circle" style="width:6px;height:6px;"></span>
+                            </span>
+                        </div>
+
+                        <!-- Bottom overlay -->
+                        <div class="position-absolute bottom-0 start-0 p-3">
+                            <div
+                                class="d-flex align-items-center gap-2 bg-white bg-opacity-25 backdrop-blur rounded-pill px-3 py-1 text-white">
+                                <small class="fw-bold">
+                                    <i class="bi bi-play-fill"></i>
+                                    242.1K
+                                </small>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- CARD 5 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
+                <div class="card border-0 rounded-4 overflow-hidden" style="min-width:260px; flex: 0 0 auto;">
                     <div class="position-relative">
                         <img src="image/Image-4.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
+                            <div class="d-flex align-items-center gap-2 rounded-pill px-2 py-1">
                                 <img src="image/Image-4.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User Five</small>
+                                <small class="fw-semibold text-white">beautybylia</small>
                             </div>
                             <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
+                                <button class="btn btn-sm text-white rounded-circle" data-bs-toggle="dropdown">
+                                    <i class="bi bi-three-dots text-white"></i>
+                                </button>
                                 <ul class="dropdown-menu dropdown-menu-end">
                                     <li><a class="dropdown-item" href="#">View</a></li>
                                     <li><a class="dropdown-item" href="#">Edit</a></li>
@@ -293,20 +366,33 @@
                                 </ul>
                             </div>
                         </div>
+
+                        <!-- Bottom overlay -->
+                        <div class="position-absolute bottom-0 start-0 p-3">
+                            <div
+                                class="d-flex align-items-center gap-2 bg-white bg-opacity-25 backdrop-blur rounded-pill px-3 py-1 text-white">
+                                <small class="fw-bold">
+                                    <i class="bi bi-play-fill"></i>
+                                    242.1K
+                                </small>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <!-- CARD 1 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
+                <!-- CARD 6 -->
+                <div class="card border-0 rounded-4 overflow-hidden" style="min-width:260px; flex: 0 0 auto;">
                     <div class="position-relative">
-                        <img src="image/Image.png" class="card-img-top" alt="">
+                        <img src="image/Image-5.png" class="card-img-top" alt="">
                         <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
-                                <img src="image/Image.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User One</small>
+                            <div class="d-flex align-items-center gap-2  rounded-pill px-2 py-1">
+                                <img src="image/Image-5.png" class="rounded-circle" width="28" height="28">
+                                <small class="fw-semibold text-white">beautybylia</small>
                             </div>
                             <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
+                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">
+                                    <i class="bi bi-three-dots text-white"></i>
+                                </button>
                                 <ul class="dropdown-menu dropdown-menu-end">
                                     <li><a class="dropdown-item" href="#">View</a></li>
                                     <li><a class="dropdown-item" href="#">Edit</a></li>
@@ -314,38 +400,63 @@
                                 </ul>
                             </div>
                         </div>
+
+                        <!-- Bottom overlay -->
+                        <div class="position-absolute bottom-0 start-0 p-3">
+                            <div
+                                class="d-flex align-items-center gap-2 bg-white bg-opacity-25 backdrop-blur rounded-pill px-3 py-1 text-white">
+                                <small class="fw-bold">
+                                    <i class="bi bi-play-fill"></i>
+                                    242.1K
+                                </small>
+                            </div>
+                        </div>
                     </div>
                 </div>
-
                 <!-- CARD 1 -->
-                <div class="card" style="min-width:260px; flex: 0 0 auto;">
-                    <div class="position-relative">
-                        <img src="image/Image.png" class="card-img-top" alt="">
-                        <div class="position-absolute top-0 start-0 end-0 d-flex justify-content-between p-2">
-                            <div class="d-flex align-items-center gap-2 bg-white rounded-pill px-2 py-1">
-                                <img src="image/Image.png" class="rounded-circle" width="28" height="28">
-                                <small class="fw-semibold">User One</small>
+                <div class="card border-0 rounded-4 overflow-hidden"
+                    style="min-width:260px; flex: 0 0 auto; aspect-ratio: 3/4;">
+                    <div class="position-relative h-100">
+                        <img src="image/Image.png" class="w-100 h-100 object-fit-cover" alt="Content">
+
+                        <div
+                            class="position-absolute top-0 start-0 end-0 d-flex justify-content-between align-items-center p-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <img src="image/Image.png" class="rounded-circle border border-white border-1"
+                                    width="32" height="32">
+                                <small class="fw-semibold text-white shadow-sm">beautybylia</small>
                             </div>
-                            <div class="dropdown">
-                                <button class="btn btn-sm rounded-circle" data-bs-toggle="dropdown">&#8942;</button>
-                                <ul class="dropdown-menu dropdown-menu-end">
-                                    <li><a class="dropdown-item" href="#">View</a></li>
-                                    <li><a class="dropdown-item" href="#">Edit</a></li>
-                                    <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
-                                </ul>
+
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="dropdown">
+                                    <button class="btn btn-link text-white p-0 border-0" data-bs-toggle="dropdown">
+                                        <i class="bi bi-three-dots text-white"></i>
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li><a class="dropdown-item" href="#">View</a></li>
+                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                        <li><a class="dropdown-item text-danger" href="#">Delete</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom overlay -->
+                        <div class="position-absolute bottom-0 start-0 p-3">
+                            <div
+                                class="d-flex align-items-center gap-2 bg-white bg-opacity-25 backdrop-blur rounded-pill px-3 py-1 text-white">
+                                <small class="fw-bold">
+                                    <i class="bi bi-play-fill"></i>
+                                    242.1K
+                                </small>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <div class="position-relative mt-4 gap-3 d-flex justify-content-center">
-                <button class="btn btn-dark rounded-pill" onclick="scrollCards(-300)">‹</button>
-                <button class="btn btn-dark rounded-pill" onclick="scrollCards(300)">›</button>
-            </div>
 
+            </div>
         </div>
     </section>
-
 
     <!-- section 3 -->
     <section class="mt-5">
@@ -370,95 +481,104 @@
     </section>
 
     <footer class="bg-light rounded-top-5 mt-5">
-    <div class="container py-5">
-        <div class="row g-4">
+        <div class="container py-5">
+            <div class="row g-4">
 
-            <div class="col-12 col-md-3 text-center text-md-start">
-                <div class="d-flex justify-content-center justify-content-md-start align-items-center gap-2 mb-3">
-                    <div style="width:160px;">
-                        <img src="image/Logo Black.svg" class="img-fluid" alt="Creators Crib">
+                <!-- Brand -->
+                <div class="col-6 col-md-3">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class=" text-white  d-flex fw-bold" style="width:36px;height:36px;">
+                            <img src="image/Logo Black.svg" alt="">
+                        </div>
                     </div>
-                </div>
-                <p class="text-secondary small mb-4 mb-md-0">
-                    Your Growth Journey <br> Starts Here
-                </p>
-            </div>
-
-            <div class="col-6 col-md-2">
-                <h6 class="fw-bold mb-3">Pages</h6>
-                <ul class="list-unstyled small">
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Home</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Features</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">How It Works</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Hall of Fame</a></li>
-                    <li><a href="#" class="text-decoration-none text-secondary">Affiliate Program</a></li>
-                </ul>
-            </div>
-
-            <div class="col-6 col-md-2">
-                <h6 class="fw-bold mb-3">Legal</h6>
-                <ul class="list-unstyled small">
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Privacy Policy</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Terms of Service</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Cookie Policy</a></li>
-                    <li><a href="#" class="text-decoration-none text-secondary">Affiliate Terms</a></li>
-                </ul>
-            </div>
-
-            <div class="col-6 col-md-2">
-                <h6 class="fw-bold mb-3">Social</h6>
-                <ul class="list-unstyled small">
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Instagram</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Twitter</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Facebook</a></li>
-                    <li><a href="#" class="text-decoration-none text-secondary">Instagram</a></li>
-                </ul>
-            </div>
-
-            <div class="col-12 col-md-3">
-                <div class="d-flex align-items-center gap-3 mb-3">
-                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; flex-shrink: 0;">
-                        <img src="Footer icon/Email.svg" style="width:24px; height:24px;" alt="">
-                    </div>
-                    <div>
-                        <div class="fw-semibold small">Email</div>
-                        <div class="small text-secondary">contact@creatorscrib</div>
-                    </div>
+                    <p class="text-secondary small mb-0">
+                        Your Growth Journey <br> Starts Here
+                    </p>
                 </div>
 
-                <div class="d-flex align-items-center gap-3 mb-3">
-                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; flex-shrink: 0;">
-                        <img src="Footer icon/Office.svg" style="width:24px; height:24px;" alt="">
+                <!-- Pages -->
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-semibold mb-3">Pages</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Home</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Features</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">How It Works</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Hall of Fame</a></li>
+                        <li><a href="#" class="text-decoration-none text-secondary">Affiliate Program</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-semibold mb-3">Legal</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Terms of Service</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Cookie Policy</a></li>
+                        <li><a href="#" class="text-decoration-none text-secondary">Affiliate Terms</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="col-6 col-md-2">
+                    <h6 class="fw-semibold mb-3">Social</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Instagram</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Twitter</a></li>
+                        <li><a href="#" class="text-decoration-none text-secondary">Facebook</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class=" col-md-3">
+                    <div class="d-flex gap-3 mb-3">
+                        <div
+                            class="bg-primary me-3 bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center">
+                            <img src="Footer icon/Email.svg" style="width:60px;height:60px;" alt="">
+                        </div>
+                        <div>
+                            <div class="fw-semibold">Email</div>
+                            <div class="small text-secondary">contact@creatorscrib</div>
+                        </div>
                     </div>
-                    <div>
-                        <div class="fw-semibold small">Office</div>
-                        <div class="small text-secondary">6391 Elgin Celina, Delaware</div>
+
+                    <div class="d-flex gap-3 mb-3">
+                        <div
+                            class="bg-primary me-3 bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center">
+                            <img src="Footer icon/Office.svg" style="width:60px;height:60px;" alt="">
+                        </div>
+                        <div>
+                            <div class="fw-semibold">Office</div>
+                            <div class="small text-secondary">6391 Elgin Celina, Delaware</div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-3">
+                        <div
+                            class="bg-primary me-3 bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center">
+                            <img src="Footer icon/Office-1.svg" style="width:60px;height:60px;" alt="">
+                        </div>
+                        <div>
+                            <div class="fw-semibold">Phone</div>
+                            <div class="small text-secondary">076 748 84 25</div>
+                        </div>
                     </div>
                 </div>
 
-                <div class="d-flex align-items-center gap-3">
-                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; flex-shrink: 0;">
-                        <img src="Footer icon/Office-1.svg" style="width:24px; height:24px;" alt="">
-                    </div>
-                    <div>
-                        <div class="fw-semibold small">Phone</div>
-                        <div class="small text-secondary">076 748 84 25</div>
-                    </div>
-                </div>
             </div>
-
         </div>
-    </div>
 
-    <div class="border-top">
-        <div class="container py-3 small text-secondary text-center text-md-start">
+        <!-- Bottom -->
+        <div class="border-top container py-3 small text-secondary">
             © 2026 Creators Crib, All rights reserved.
         </div>
-    </div>
-</footer>
+    </footer>
 
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
+    <script src="js/section3.js"></script>
+
 
 </body>
 
