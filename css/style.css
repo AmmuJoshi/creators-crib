@@ -23,6 +23,12 @@
     /* Optional: invert logo color for dark on white background */
 }
 
+/* section 1 */
+.bg {
+    background-image: url('../image/bg-hero.png');
+    background-size: cover;
+}
+
 /* section 2 */
 
 .social-marquee-wrapper {
